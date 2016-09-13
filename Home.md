@@ -19,4 +19,4 @@ Assuming you have downloaded [BSSP](https://github.com/lpzun/bssp), then
 The BSSP downloads on this site are available from [github](https://github.com/lpzun/bssp) under the [MIT license](https://github.com/lpzun/bssp/blob/master/LICENSE).
 
 ## Support or Contact
-Having trouble with Pages? Check out our [documentation](http://lpzun.github.io/bssp/) or [contact support](http://www.ccs.neu.edu/home/lpzun/) and we’ll help you sort it out.
+Having trouble with Pages? Check out our [contact support](http://www.ccs.neu.edu/home/lpzun/) and we’ll help you sort it out.
